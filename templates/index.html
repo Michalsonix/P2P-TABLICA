@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tablica Wiadomości</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Jesteś: {{ user }}</h1>
+    <div class="controls">
+        <input type="text" id="msgInput" placeholder="Napisz wiadomość..." autofocus>
+        <button onclick="sendMessage()">Wyślij</button>
+        <select id="fontSize" onchange="changeFont()">
+            <option value="14px">Mała</option>
+            <option value="18px" selected>Średnia</option>
+            <option value="24px">Duża</option>
+            <option value="32px">Wielka</option>
+        </select>
+    </div>
+    <div id="chatBox" class="chatBox"></div>
+</div>
+<script src="/static/script.js"></script>
+</body>
+</html>
