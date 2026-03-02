@@ -1,0 +1,11 @@
+instalujemy pythona 3.10 lub nowszego:
+https://www.python.org/downloads/
+(program napisany został w 3.14.3)
+
+po instalacji pythona wchodzimy w cmd i instalujemy bibliotekę "flask" oraz "requests" ponieważ są potrzebne do wysyłania danych oraz otwarcia witryny internetowej jako localhost
+
+po tych krokach klikamy start.bat z dowolnej lokalizacji ale zalecam wybrać taką w której trzymacie programy np "Program Files (x86)"
+uruchamiamy ponownie komputer lub jeśli chcemy wymusić start wystarczy że wejdziemy win+r i wpiszemy "shell:startup", będzie tam skrót który uruchamia tablice po ponownym uruchomieniu
+
+UWAGA!
+  gdy start.bat zostal uruchomiony, nie mozna zmieniać ścieżki pliku ponieważ skrót nie będzie znał nowej lokalizacji!!
